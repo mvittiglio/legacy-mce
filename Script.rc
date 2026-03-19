@@ -1,0 +1,204 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#define APSTUDIO_HIDDEN_SYMBOLS
+#include "windows.h"
+#undef APSTUDIO_HIDDEN_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+DLG_SCRNSAVECONFIGURE DIALOG DISCARDABLE  0, 0, 386, 250
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION
+CAPTION "Matrix Code Emulator"
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",ID_OK,135,230,50,14
+    PUSHBUTTON      "Cancel",ID_CANCEL,199,230,50,14
+    LTEXT           "Resolution",IDC_STATIC,4,33,34,8
+    LTEXT           "http://www.chaossoft.com",IDC_HOMEPAGEURL,173,207,86,8
+    CTEXT           "Matrix Code Emulator vx.xx",IDC_VERSIONSTRING,133,196,
+                    118,8
+    LTEXT           "Matrix density (0-400)",IDC_STATIC,201,4,68,8
+    EDITTEXT        IDC_DENSITY,201,15,40,14,ES_AUTOHSCROLL
+    LTEXT           "Highlight percentage (0-100):",IDC_STATIC,281,4,92,8
+    EDITTEXT        IDC_HIGHLIGHTDENSITY,281,17,40,14,ES_AUTOHSCROLL
+    LTEXT           "Scroller speed:",IDC_STATIC,197,37,48,8
+    COMBOBOX        IDC_RESOLUTION,4,44,185,300,CBS_DROPDOWNLIST | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Slider1",IDC_SPEED,"msctls_trackbar32",TBS_BOTH | 
+                    TBS_NOTICKS | WS_TABSTOP,253,34,130,15
+    LTEXT           "Device:",IDC_STATIC,4,5,26,8
+    COMBOBOX        IDC_DEVICE,4,16,185,300,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "Flip glyphs horizontal",IDC_FLIPGLYPHSHORZ,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,202,58,81,10
+    CONTROL         "Flip glyphs vertical",IDC_FLIPGLYPHSVERT,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,286,58,73,10
+    CONTROL         "Enable logging",IDC_LOGGING,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,9,154,63,10
+    LTEXT           "Color:",IDC_STATIC,8,81,19,8
+    CONTROL         "Red",IDC_TINTRED,"Button",BS_AUTORADIOBUTTON,39,81,29,
+                    10
+    CONTROL         "Green",IDC_TINTGREEN,"Button",BS_AUTORADIOBUTTON,83,81,
+                    35,10
+    CONTROL         "Blue",IDC_TINTBLUE,"Button",BS_AUTORADIOBUTTON,129,81,
+                    30,10
+    CONTROL         "Cycle colors every",IDC_CYCLECOLORS,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,9,98,73,10
+    CONTROL         "Slider1",IDC_DISPLACEX,"msctls_trackbar32",TBS_BOTH | 
+                    TBS_NOTICKS | WS_TABSTOP,61,114,127,15
+    LTEXT           "X displacement:",IDC_STATIC,7,116,51,8
+    CONTROL         "Slider1",IDC_DISPLACEY,"msctls_trackbar32",TBS_BOTH | 
+                    TBS_NOTICKS | WS_TABSTOP,61,132,127,15
+    LTEXT           "Y displacement:",IDC_STATIC,7,135,51,8
+    EDITTEXT        IDC_CYCLETIME,83,96,40,14,ES_AUTOHSCROLL
+    LTEXT           "second(s)",IDC_STATIC,127,98,32,8
+    CONTROL         "Use current resolution for all screens",IDC_KEEPRES,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,9,63,130,10
+    CONTROL         "Use default messages",IDC_MSG_USEDEFAULT,"Button",
+                    BS_AUTORADIOBUTTON,202,112,85,10
+    CONTROL         "No messages",IDC_MSG_NONE,"Button",BS_AUTORADIOBUTTON,
+                    202,98,59,10
+    CONTROL         "Use file:",IDC_MSG_USEFILE,"Button",BS_AUTORADIOBUTTON,
+                    202,126,41,10
+    EDITTEXT        IDC_MSG_FILE,244,124,94,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "Browse",IDC_MSG_FILEBROWSE,341,124,38,14
+    CONTROL         "Ignore mouse",IDC_IGNORE_MOUSE,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,9,168,59,10
+    LTEXT           "Message display time (seconds):",IDC_STATIC,200,162,102,
+                    8
+    EDITTEXT        IDC_MSG_DISPLAYTIME,306,160,40,14,ES_AUTOHSCROLL
+    LTEXT           "Message density:",IDC_STATIC,200,181,56,8
+    CONTROL         "Slider1",IDC_MSG_DENSITY,"msctls_trackbar32",TBS_BOTH | 
+                    TBS_NOTICKS | WS_TABSTOP,255,178,130,15
+    CONTROL         "WinNT fix",IDC_WINNTFIX,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,83,154,47,10
+    CONTROL         "Code traces density (0-100)",IDC_CODETRACE,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,202,79,102,10
+    EDITTEXT        IDC_CODETRACEDENSITY,304,77,40,14,ES_AUTOHSCROLL
+    LTEXT           "Information, support and updates on our homepage,",
+                    IDC_STATIC,7,207,164,8
+    LTEXT           "where you will also find new message",IDC_STATIC,260,
+                    207,118,8
+    LTEXT           "files and a description of how to create and modify your own messages",
+                    IDC_STATIC,81,218,222,8
+    CONTROL         "Randomize messages",IDC_MSG_RANDOMIZE,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,203,147,85,10
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DATAFILE
+//
+
+IDR_DATAFILE_GLYPH      DATAFILE DISCARDABLE    "glyph2.ani"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_ICON1               ICON    DISCARDABLE     "icon1.ico"
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define APSTUDIO_HIDDEN_SYMBOLS\r\n"
+    "#include ""windows.h""\r\n"
+    "#undef APSTUDIO_HIDDEN_SYMBOLS\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    DLG_SCRNSAVECONFIGURE, DIALOG
+    BEGIN
+        BOTTOMMARGIN, 244
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// Swedish resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_SVE)
+#ifdef _WIN32
+LANGUAGE LANG_SWEDISH, SUBLANG_DEFAULT
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DATAFILE
+//
+
+IDR_DATAFILE_CHAR       DATAFILE DISCARDABLE    "char.ani"
+IDR_DATAFILE_MESSAGES   DATAFILE DISCARDABLE    "messages.txt"
+#endif    // Swedish resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
